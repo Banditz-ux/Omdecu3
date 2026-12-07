@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#0F172A"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvDeviceIdInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Device ID: -"
+        android:textColor="#93C5FD"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/etLicenseKey"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="10dp"
+        android:background="#1E293B"
+        android:hint="Masukkan kode lisensi"
+        android:inputType="textCapCharacters"
+        android:paddingHorizontal="12dp"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#64748B" />
+
+    <TextView
+        android:id="@+id/tvLicenseStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:textColor="#FCA5A5"
+        android:textSize="12sp" />
+
+    <Button
+        android:id="@+id/btnVerifyLicense"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_pill_blue"
+        android:text="Aktifkan"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+</LinearLayout>
