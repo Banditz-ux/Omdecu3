@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#0F172A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <CheckBox
+            android:id="@+id/cbUseFakeGps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aktifkan Fake Koordinat (GPS)"
+            android:textColor="#F8FAFC" />
+
+        <CheckBox
+            android:id="@+id/cbMoveFakeGps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gerakkan Koordinat Fake Otomatis"
+            android:textColor="#F8FAFC" />
+
+        <EditText
+            android:id="@+id/etFakeLat"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Latitude (contoh: -6.4062)"
+            android:inputType="numberDecimal|numberSigned"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etFakeLng"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Longitude (contoh: 107.4631)"
+            android:inputType="numberDecimal|numberSigned"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etFakeAlt"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Altitude msnm (contoh: 70.3)"
+            android:inputType="numberDecimal|numberSigned"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etFakeSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Speed km/h (contoh: 0.0)"
+            android:inputType="numberDecimal"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <CheckBox
+            android:id="@+id/cbUseFakeTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Aktifkan Tanggal &amp; Waktu Manual"
+            android:textColor="#F8FAFC" />
+
+        <CheckBox
+            android:id="@+id/cbRunManualClock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jam berjalan detik demi detik dari waktu manual"
+            android:textColor="#F8FAFC" />
+
+        <EditText
+            android:id="@+id/etManualDate"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Tanggal YYYY-MM-DD (contoh: 2026-11-30)"
+            android:inputType="date"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etManualTime"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Jam HH:mm:ss (contoh: 15:16:20)"
+            android:inputType="time"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Alamat / Baris lokasi"
+            android:inputType="text"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+
+        <EditText
+            android:id="@+id/etFullName"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:background="#1E293B"
+            android:hint="Nama Lengkap Anda"
+            android:inputType="textPersonName"
+            android:paddingHorizontal="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B" />
+    </LinearLayout>
+</ScrollView>
